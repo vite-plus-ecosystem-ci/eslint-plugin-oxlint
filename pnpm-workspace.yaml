@@ -1,8 +1,8 @@
 catalog:
-  vite-plus: 1.5.0
-  vite: npm:@voidzero-dev/vite-plus-core@1.5.0
-  vitest: 5.1.0
-  '@vitest/coverage-v8': 5.1.0
+  vite-plus: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vitest: 5.1.2
+  '@vitest/coverage-v8': 5.1.2
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - '@oxc-project/*'
