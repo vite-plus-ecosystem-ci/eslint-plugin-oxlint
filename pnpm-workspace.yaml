@@ -1,6 +1,6 @@
 catalog:
-  vite-plus: 1.10.0
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
   vitest: 5.1.2
   '@vitest/coverage-v8': 5.1.2
 minimumReleaseAgeExclude:
@@ -43,10 +43,8 @@ minimumReleaseAgeExclude:
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
 verifyDepsBeforeRun: install
 overrides:
   vite@*: 'catalog:'
